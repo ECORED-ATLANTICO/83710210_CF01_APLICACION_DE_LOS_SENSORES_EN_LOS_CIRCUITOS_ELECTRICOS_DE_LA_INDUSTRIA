@@ -312,20 +312,20 @@
             tbody
               tr
                 td.fw-bold Representación
-                td Continua.
-                td Discreta.
+                td Continua
+                td Discreta
               tr
                 td.fw-bold Valores
-                td Puede presentar diferentes valores dentro de un intervalo.
-                td Utiliza estados definidos.
+                td Puede presentar diferentes valores dentro de un intervalo
+                td Utiliza estados definidos
               tr
                 td.fw-bold Ejemplo
-                td Variación continua de una tensión.
-                td 0 y 1.
+                td Variación continua de una tensión
+                td 0 y 1
               tr
                 td.fw-bold Aplicación
-                td Representación de variables físicas.
-                td Procesamiento electrónico y lógico.
+                td Representación de variables físicas
+                td Procesamiento electrónico y lógico
 
 
 
