@@ -390,14 +390,14 @@
         //-       span El SPAN indica la diferencia entre esos dos límites.
 
         figure.mb-0
-          img(src="@/assets/curso/tema1/img26.png", alt="Representación del rango").mx-auto
+          img(src="@/assets/curso/tema1/img26.png", alt="").mx-auto
 
       .col-lg-6.order-1.order-lg-2
         .row.justify-content-center.mb-4
           .titulo-sexto.color-acento-contenido.mb-4
             h5.text-bold.mb-2 Figura 1.
             span Representación del rango
-          img.mb-3(data-aos="fade-up", src="@/assets/curso/tema1/img42.png", alt="Representación de un rango de temperatura entre 100 °C y 300 °C. El límite inferior (RI) corresponde a 100 °C y el límite superior (RS) a 300 °C. Entre ambos límites se representa un SPAN de 200 °C.").mx-auto
+          img.mb-3(data-aos="fade-up", src="@/assets/curso/tema1/img42.png", alt="").mx-auto
         
         p.mb-0 Esta representación permite visualizar la relación entre los límites del instrumento y su SPAN.
           

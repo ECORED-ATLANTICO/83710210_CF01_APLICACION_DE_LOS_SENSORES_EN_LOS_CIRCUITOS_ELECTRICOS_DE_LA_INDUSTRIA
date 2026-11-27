@@ -225,33 +225,32 @@ export default {
   ],
   referencias: [
     {
-      referencia:
-        'Davis, C. (2018). <em>Electromechanical systems</em>. SHAREOK.',
+      referencia: 'Davis, C. (2018). Electromechanical systems. SHAREOK.',
       link: 'https://open.umn.edu/opentextbooks/textbooks/1707',
     },
     {
       referencia:
-        'Dyer, J., & Davis, C. (2020). <em>Measurement and instrumentation: An introduction to concepts and methods</em>. SHAREOK.',
+        'Dyer, J., & Davis, C. (2020). Measurement and instrumentation: An introduction to concepts and methods. SHAREOK.',
       link: 'https://open.umn.edu/opentextbooks/textbooks/measurement-and-instrumentation-an-introduction-to-concepts-and-methods',
     },
     {
       referencia:
-        'Moebs, W., Ling, S. J., & Sanny, J. (2021). <em>Física universitaria volumen 2</em>. OpenStax.',
+        'Moebs, W., Ling, S. J., & Sanny, J. (2021). Física universitaria volumen 2. OpenStax.',
       link: 'https://openstax.org/books/f%C3%ADsica-universitaria-volumen-2/pages/10-4-instrumentos-de-medicion-electrica',
     },
     {
       referencia:
-        'Moebs, W., Ling, S. J., & Sanny, J. (2021). <em>Física universitaria volumen 1</em>. OpenStax.',
+        'Moebs, W., Ling, S. J., & Sanny, J. (2021). Física universitaria volumen 1. OpenStax.',
       link: 'https://openstax.org/books/f%C3%ADsica-universitaria-volumen-1/pages/1-2-unidades-y-estandares',
     },
     {
       referencia:
-        'Moebs, W., Ling, S. J., & Sanny, J. (2017). <em>University Physics Volume 1</em>. OpenStax.',
+        'Moebs, W., Ling, S. J., & Sanny, J. (2017). University Physics Volume 1. OpenStax.',
       link: 'https://openstax.org/books/university-physics-volume-1/pages/1-6-significant-figures',
     },
     {
       referencia:
-        'Tiberius, C., & Mulder, M. (2026). <em>Engineering signal analysis: From Fourier to filtering: Theory</em>. TU Delft Open.',
+        'Tiberius, C., & Mulder, M. (2026). Engineering signal analysis: From Fourier to filtering: Theory. TU Delft Open.',
       link: 'https://open.umn.edu/opentextbooks/textbooks/engineering-signal-analysis-from-fourier-to-filtering-theory',
     },
   ],

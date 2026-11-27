@@ -44,7 +44,7 @@
         .crd_hover_txt(data-aos="flip-left").tarjeta
           .crd_hover_txt--img
             figure
-              img(src="@/assets/curso/tema4/img03.png", alt="Sensor")
+              img(src="@/assets/curso/tema4/img03.png", alt="")
           .crd_hover_txt--body
             h4.mb-3.text-center Sensor
             p.mb-0 Capta el valor de la variable del proceso y genera una señal de salida.
@@ -53,7 +53,7 @@
         .crd_hover_txt(data-aos="flip-left").tarjeta
           .crd_hover_txt--img
             figure
-              img(src="@/assets/curso/tema4/img04.png", alt="Transductor")
+              img(src="@/assets/curso/tema4/img04.png", alt="")
           .crd_hover_txt--body
             h4.mb-3.text-center Transductor
             p.mb-0 Recibe la señal asociada a una o más cantidades físicas y la convierte, modificada o no, en una señal de salida adecuada para continuar el proceso.
@@ -62,7 +62,7 @@
         .crd_hover_txt(data-aos="flip-left").tarjeta
           .crd_hover_txt--img
             figure
-              img(src="@/assets/curso/tema4/img05.png", alt="Sistema electrónico")
+              img(src="@/assets/curso/tema4/img05.png", alt="")
           .crd_hover_txt--body
             h4.mb-3.text-center Sistema electrónico
             p.mb-0 Recibe la señal proveniente de la etapa de captación y transformación para realizar el procesamiento correspondiente.

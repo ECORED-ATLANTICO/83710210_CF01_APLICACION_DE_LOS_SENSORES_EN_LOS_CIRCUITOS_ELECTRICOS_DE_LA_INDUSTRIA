@@ -58,7 +58,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Correcto. La medición es el proceso mediante el cual se determina el valor de una variable física comparándola con un patrón o unidad de medida preestablecida.',
+            'La medición es el proceso mediante el cual se determina el valor de una variable física comparándola con un patrón o unidad de medida preestablecida.',
           mensaje_incorrecto:
             'Respuesta incorrecta, revise nuevamente el contenido del componente formativo.',
         },
@@ -125,7 +125,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Correcto. El sensor permite captar información relacionada con una variable física presente en un proceso.',
+            'El sensor permite captar información relacionada con una variable física presente en un proceso.',
           mensaje_incorrecto:
             'Respuesta incorrecta, revise nuevamente el contenido del componente formativo.',
         },
@@ -158,7 +158,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Correcto. La temperatura es una variable física que puede ser detectada y medida mediante sensores.',
+            'La temperatura es una variable física que puede ser detectada y medida mediante sensores.',
           mensaje_incorrecto:
             'Respuesta incorrecta, revise nuevamente el contenido del componente formativo.',
         },
@@ -224,7 +224,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Correcto. La captación permite obtener información de una variable física mediante los elementos destinados para su medición.',
+            'La captación permite obtener información de una variable física mediante los elementos destinados para su medición.',
           mensaje_incorrecto:
             'Respuesta incorrecta, revise nuevamente el contenido del componente formativo.',
         },
@@ -291,7 +291,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Correcto. Una señal analógica puede variar de manera continua y representar diferentes valores de una variable física.',
+            'Una señal analógica puede variar de manera continua y representar diferentes valores de una variable física.',
           mensaje_incorrecto:
             'Respuesta incorrecta, revise nuevamente el contenido del componente formativo.',
         },
@@ -323,7 +323,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Correcto. Las señales binarias utilizan dos estados para representar información, comúnmente asociados con los valores 0 y 1.',
+            'Las señales binarias utilizan dos estados para representar información, comúnmente asociados con los valores 0 y 1.',
           mensaje_incorrecto:
             'Respuesta incorrecta, revise nuevamente el contenido del componente formativo.',
         },
@@ -392,7 +392,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Correcto. El acondicionamiento permite adaptar las señales para que puedan ser captadas correctamente por el elemento procesador.',
+            'El acondicionamiento permite adaptar las señales para que puedan ser captadas correctamente por el elemento procesador.',
           mensaje_incorrecto:
             'Respuesta incorrecta, revise nuevamente el contenido del componente formativo.',
         },
@@ -459,7 +459,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Correcto. El sensor constituye uno de los elementos que permiten obtener información de las variables presentes en el proceso.',
+            'El sensor constituye uno de los elementos que permiten obtener información de las variables presentes en el proceso.',
           mensaje_incorrecto:
             'Respuesta incorrecta, revise nuevamente el contenido del componente formativo.',
         },
@@ -492,7 +492,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Correcto. En términos generales, el sensor permite captar la variable y generar una señal que posteriormente puede ser acondicionada y procesada.',
+            'En términos generales, el sensor permite captar la variable y generar una señal que posteriormente puede ser acondicionada y procesada.',
           mensaje_incorrecto:
             'Respuesta incorrecta, revise nuevamente el contenido del componente formativo.',
         },
@@ -560,7 +560,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Correcto. La información captada por los sensores puede ser procesada para establecer acciones de control sobre el proceso.',
+            'La información captada por los sensores puede ser procesada para establecer acciones de control sobre el proceso.',
           mensaje_incorrecto:
             'Respuesta incorrecta, revise nuevamente el contenido del componente formativo.',
         },
@@ -593,7 +593,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Correcto. Las compuertas lógicas hacen parte de los elementos utilizados en sistemas electrónicos básicos de control.',
+            'Las compuertas lógicas hacen parte de los elementos utilizados en sistemas electrónicos básicos de control.',
           mensaje_incorrecto:
             'Respuesta incorrecta, revise nuevamente el contenido del componente formativo.',
         },
@@ -660,7 +660,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Correcto. La selección del sensor debe responder a la variable que se desea captar y a las condiciones del proceso.',
+            'La selección del sensor debe responder a la variable que se desea captar y a las condiciones del proceso.',
           mensaje_incorrecto:
             'Respuesta incorrecta, revise nuevamente el contenido del componente formativo.',
         },

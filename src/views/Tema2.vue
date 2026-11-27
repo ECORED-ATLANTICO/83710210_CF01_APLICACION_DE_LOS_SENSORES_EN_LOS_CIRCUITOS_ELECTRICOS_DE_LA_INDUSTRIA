@@ -367,7 +367,7 @@
         .crd_hover_txt(data-aos="flip-left").tarjeta
           .crd_hover_txt--img
             figure
-              img(src="@/assets/curso/tema2/img11.png", alt="Inductivos")
+              img(src="@/assets/curso/tema2/img11.png", alt="")
           .crd_hover_txt--body
             h4.mb-3.text-center Inductivos
             p.mb-0 Los transductores inductivos descritos en el material utilizan un sistema formado por devanados, uno fijo y otro móvil. Cuando el devanado fijo es alimentado mediante corriente alterna, se induce una señal en el devanado secundario. La señal depende de la posición relativa entre los devanados. La variación de posición se convierte así en una variación de la señal obtenida.
@@ -376,7 +376,7 @@
         .crd_hover_txt(data-aos="flip-left").tarjeta
           .crd_hover_txt--img
             figure
-              img(src="@/assets/curso/tema2/img12.png", alt="Capacitivos")
+              img(src="@/assets/curso/tema2/img12.png", alt="")
           .crd_hover_txt--body
             h4.mb-3.text-center Capacitivos
             p.mb-0 Los transductores capacitivos pueden utilizarse para medir distancias y se basan en la variación de la capacidad de un condensador. El material señala que pueden medir distancias de algunos metros y que presentan poca exactitud.
@@ -385,7 +385,7 @@
         .crd_hover_txt(data-aos="flip-left").tarjeta
           .crd_hover_txt--img
             figure
-              img(src="@/assets/curso/tema2/img13.png", alt="Encoders")
+              img(src="@/assets/curso/tema2/img13.png", alt="")
           .crd_hover_txt--body
             h4.mb-3.text-center Encoders
             p.mb-0 Los encoders permiten medir posiciones lineales o angulares y proporcionan una señal de salida digital. El material los describe como dispositivos constituidos por discos que se acoplan directamente o mediante un sistema de engranajes al eje de un motor-reductor cuya posición se desea determinar.
@@ -586,15 +586,15 @@
             img(src="@/assets/curso/tema2/img22.png", data-aos="zoom-in")
         .col-lg-8.order-lg-2
           TabsA.color-acento-botones
-            .tarjeta.color-acento-botones--borde.p-4(titulo="Fotorresistencias o LDR")
+            .tarjeta.color-acento-botones--borde.p-4(titulo="LDR")
               p.mb-3 Las LDR modifican su resistencia dependiendo de la cantidad de luz que incide sobre ellas.
               p.mb-2 La relación puede expresarse:
               p.mb-0.text-bold Luz → variación de resistencia → señal
 
-            .tarjeta.color-acento-botones--borde.p-4(titulo="Fotodiodos")
+            .tarjeta.color-acento-botones--borde.p-4(titulo="Fotodiodo")
               p.mb-0 El funcionamiento del fotodiodo se basa en la conducción inversa de un diodo cuando se encuentra sometido a la acción de la luz.
 
-            .tarjeta.color-acento-botones--borde.p-4(titulo="Fototransistores")
+            .tarjeta.color-acento-botones--borde.p-4(titulo="Fototransistor")
               p.mb-3 El fototransistor presenta un funcionamiento similar al de un transistor, pero la corriente asociada a la base es suministrada por la acción de la luz.
               p.mb-0 Estos dispositivos permiten incorporar la detección de luz dentro de sistemas electrónicos.
             
